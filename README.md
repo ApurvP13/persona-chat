@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sadhguru Persona Chatbot
+
+A sophisticated Next.js chatbot application featuring Sadhguru, the renowned Indian yogi, mystic, and spiritual teacher. Engage in profound conversations about consciousness, life, spirituality, and the human experience.
+
+## Features
+
+- 🕉️ Authentic Sadhguru persona with intellectual depth
+- 💬 Real-time streaming responses with elegant typing indicators
+- 🎨 Sophisticated, serene UI with warm earth tones
+- ⚡ Built with Next.js 15 and React 19
+- 🧘 Powered by Mistral AI for nuanced spiritual discourse
+- 🎯 No corny asterisk actions - pure, sophisticated dialogue
+
+## Philosophy
+
+This chatbot embodies Sadhguru's teaching approach:
+- Deep spiritual wisdom presented with clarity
+- Balance between ancient knowledge and modern pragmatism
+- Intellectually rigorous yet accessible
+- Focus on experiential understanding over beliefs
+- Thoughtful inquiry into consciousness and human nature
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+1. Node.js 18+ installed
+2. A Mistral API key from [console.mistral.ai](https://console.mistral.ai/)
+
+### Installation
+
+1. Clone the repository
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Create a `.env.local` file in the root directory:
+
+```env
+MISTRAL_API_KEY=your_mistral_api_key_here
+```
+
+4. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How It Works
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- The chatbot uses Mistral AI's API with a carefully crafted system prompt that captures Sadhguru's wisdom and communication style
+- Responses are streamed in real-time for a natural, flowing conversation
+- The UI features warm, earthy tones and smooth animations for a meditative experience
+- All messages are processed through the `/api/chatbot` route
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework:** Next.js 15
+- **UI:** React 19 + Tailwind CSS 4
+- **AI:** Mistral AI (mistral-small-latest model)
+- **Language:** TypeScript
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/
+│   ├── api/
+│   │   └── chatbot/
+│   │       └── route.ts       # API route with Sadhguru prompt
+│   ├── page.tsx               # Main chat interface
+│   ├── layout.tsx             # Root layout
+│   └── globals.css            # Global styles
+```
 
-## Deploy on Vercel
+## Design Principles
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Sophisticated:** No corny elements or spiritual clichés
+- **Serene:** Warm earth tones (amber, orange, stone)
+- **Clean:** Minimal, zen-like aesthetic
+- **Intellectual:** Deep, thoughtful conversations
+- **Accessible:** Complex ideas presented clearly
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Customization
+
+To customize the persona or adjust the teaching style, edit the `SADHGURU_SYSTEM_PROMPT` in `src/app/api/chatbot/route.ts`.
+
+## Topics You Can Explore
+
+- Consciousness and awareness
+- Inner engineering and self-transformation
+- Yoga and meditation
+- Life, death, and existence
+- Human psychology and behavior
+- Modern life challenges
+- Science and spirituality
+- Philosophy and wisdom
+
+## License
+
+MIT
